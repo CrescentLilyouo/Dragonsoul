@@ -2804,13 +2804,13 @@
     "portrait": "/verified-guide/3d53df6c9b611700.png",
     "variants": [
       {
-        "tier": "未評",
-        "requirement": "",
-        "equipment": "",
-        "oldNote": "",
+        "tier": "S+",
+        "requirement": "最低紅1，越高星越好",
+        "equipment": "疾速\n低語，鷹像",
+        "oldNote": "＊首日初評，待後續測試\n在彼岸只能轉星相家靠自己觸發元反疊攻擊，傷害還是可觀。\n在元素有薩德或冰坦幫忙聚怪可以靠自己疊遺言，新元素大C。",
         "newNote": "",
         "pvp": "",
-        "tower": "",
+        "tower": "S+",
         "specialist": false
       }
     ]

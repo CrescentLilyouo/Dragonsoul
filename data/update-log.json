@@ -57,6 +57,21 @@
         "既有角色ID、持有、星數、備註、截圖核對資料、localStorage鍵、個人配隊與抽卡建議",
         "news.json與data/news.json"
       ]
+    },
+    {
+      "checkedAt": "2026-12-02T21:02:39+08:00",
+      "source": "https://reurl.cc/rKOAXk",
+      "changes": [
+        "六職業111列按全名與專武版本比對；艾貝爾原表新增首日初評。",
+        "tier: 未評 → S+",
+        "requirement:  → 最低紅1，越高星越好",
+        "equipment:  → 疾速\n低語，鷹像",
+        "tower:  → S+",
+        "oldNote:  → ＊首日初評，待後續測試\n在彼岸只能轉星相家靠自己觸發元反疊攻擊，傷害還是可觀。\n在元素有薩德或冰坦幫忙聚怪可以靠自己疊遺言，新元素大C。"
+      ],
+      "preserved": [
+        "既有ID、持有、星數、備註、截圖核對、localStorage鍵、個人配隊、台服日期與公告資料"
+      ]
     }
   ]
 }
