@@ -24,7 +24,7 @@
   "2": [
     {
       "name": "永夜女王 • 莉莉絲",
-      "row": "6",
+      "row": "7",
       "sheet": "刺客",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=3323578",
       "equipment": "生命套/加費套PVP                急速套/減費套PVE",
@@ -35,7 +35,7 @@
   "3": [
     {
       "name": "命運女忍者 • 霞",
-      "row": "7",
+      "row": "8",
       "sheet": "刺客",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=3323578",
       "equipment": "低語/暴傷/雕像",
@@ -46,7 +46,7 @@
   "4": [
     {
       "name": "刀鋒魔偶・皮諾丘",
-      "row": "8",
+      "row": "9",
       "sheet": "刺客",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=3323578",
       "equipment": "低語/急速套/雕像",
@@ -57,7 +57,7 @@
   "5": [
     {
       "name": "鷹之勇者 • 齊格露德",
-      "row": "9",
+      "row": "10",
       "sheet": "刺客",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=3323578",
       "equipment": "低語/急速套/雕像",
@@ -68,7 +68,7 @@
   "6": [
     {
       "name": "無雙劍豪 • 凜",
-      "row": "10",
+      "row": "11",
       "sheet": "刺客",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=3323578",
       "equipment": "攻速套+貓貓+聖樹",
@@ -79,7 +79,7 @@
   "7": [
     {
       "name": "幽冥公主 • 扎格柔絲",
-      "row": "11",
+      "row": "12",
       "sheet": "刺客",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=3323578",
       "equipment": "急速套\n減費套/低語+雕像",
@@ -90,10 +90,10 @@
   "8": [
     {
       "name": "復仇女神 • 涅墨西斯",
-      "row": "12",
+      "row": "13",
       "sheet": "刺客",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=3323578",
-      "equipment": "急速套\n減費套",
+      "equipment": "急速套\n減費套 ",
       "portrait": "/verified-guide/445113d7aa704e90.png",
       "equipmentImages": []
     }
@@ -101,7 +101,7 @@
   "9": [
     {
       "name": "魅夜之狩 • 芬里爾",
-      "row": "13",
+      "row": "14",
       "sheet": "刺客",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=3323578",
       "equipment": "低語/暴傷/雕像",
@@ -112,7 +112,7 @@
   "10": [
     {
       "name": "塵世巨蟒 • 耶夢加得",
-      "row": "14",
+      "row": "15",
       "sheet": "刺客",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=3323578",
       "equipment": "攻擊套\n低語+鷹像",
@@ -123,7 +123,7 @@
   "11": [
     {
       "name": "太極宗師 • 潘君寶",
-      "row": "15",
+      "row": "16",
       "sheet": "刺客",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=3323578",
       "equipment": "/",
@@ -134,7 +134,7 @@
   "12": [
     {
       "name": "四聖 • 白虎",
-      "row": "16",
+      "row": "17",
       "sheet": "刺客",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=3323578",
       "equipment": "/",
@@ -145,7 +145,7 @@
   "13": [
     {
       "name": "死亡騎士 • 莫德雷德",
-      "row": "17",
+      "row": "18",
       "sheet": "刺客",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=3323578",
       "equipment": "低語/急速套/雕像",
@@ -156,7 +156,7 @@
   "14": [
     {
       "name": "湖上騎士 • 蘭斯洛特",
-      "row": "18",
+      "row": "19",
       "sheet": "刺客",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=3323578",
       "equipment": "/",
@@ -200,7 +200,7 @@
   "18": [
     {
       "name": "皇家火槍手 • 達達尼昂",
-      "row": "6",
+      "row": "7",
       "sheet": "射手",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1378722359",
       "equipment": "急速套\n低語/鷹像",
@@ -211,7 +211,7 @@
   "19": [
     {
       "name": "紳士怪盜 • 亞森羅蘋",
-      "row": "7",
+      "row": "8",
       "sheet": "射手",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1378722359",
       "equipment": "急速套\n減費套",
@@ -222,7 +222,7 @@
   "20": [
     {
       "name": "破魔巫女 • 卑彌呼",
-      "row": "8",
+      "row": "9",
       "sheet": "射手",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1378722359",
       "equipment": "攻擊套/爆傷套\n低語+鷹像",
@@ -233,7 +233,7 @@
   "21": [
     {
       "name": "炎魔 • 依芙利特",
-      "row": "9",
+      "row": "10",
       "sheet": "射手",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1378722359",
       "equipment": "爆擊套/爆傷套\n低語/鷹像",
@@ -244,7 +244,7 @@
   "22": [
     {
       "name": "腐敗花蕾 • 寧蘿絲",
-      "row": "10",
+      "row": "11",
       "sheet": "射手",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1378722359",
       "equipment": "攻速套/爆傷套\n低語/鷹像",
@@ -253,7 +253,7 @@
     },
     {
       "name": "腐敗花蕾 • 寧蘿絲         (專武)",
-      "row": "11",
+      "row": "12",
       "sheet": "射手",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1378722359",
       "equipment": "低語/鷹像/攻擊套",
@@ -264,7 +264,7 @@
   "24": [
     {
       "name": "智慧巨人 • 密米爾",
-      "row": "12",
+      "row": "13",
       "sheet": "射手",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1378722359",
       "equipment": "急速套/爆傷套\n低語+鷹像",
@@ -275,7 +275,7 @@
   "25": [
     {
       "name": "緋刃劍魂 • 荊",
-      "row": "13",
+      "row": "14",
       "sheet": "射手",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1378722359",
       "equipment": "爆擊套/暴傷套\n低語+楓葉",
@@ -284,7 +284,7 @@
     },
     {
       "name": "緋刃劍魂 • 荊                   (專武)",
-      "row": "14",
+      "row": "15",
       "sheet": "射手",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1378722359",
       "equipment": "暴傷套\n低語+楓葉",
@@ -295,7 +295,7 @@
   "28": [
     {
       "name": "萬蛇之母 • 美杜莎",
-      "row": "16",
+      "row": "17",
       "sheet": "射手",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1378722359",
       "equipment": "攻速套+提豐+龍血\nor\n急速套+減費套",
@@ -306,7 +306,7 @@
   "29": [
     {
       "name": "雙生鴉靈 • 福金&霧尼",
-      "row": "17",
+      "row": "18",
       "sheet": "射手",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1378722359",
       "equipment": "攻速套\n提豐+鷹像",
@@ -317,7 +317,7 @@
   "30": [
     {
       "name": "光耀元素 • 洛瑞琳",
-      "row": "18",
+      "row": "19",
       "sheet": "射手",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1378722359",
       "equipment": "攻擊套/爆傷套\n低語+鷹像",
@@ -328,7 +328,7 @@
   "31": [
     {
       "name": "獵魔人 • 范海辛",
-      "row": "19",
+      "row": "20",
       "sheet": "射手",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1378722359",
       "equipment": "/",
@@ -339,7 +339,7 @@
   "32": [
     {
       "name": "蠻地獵手 • 涅索斯",
-      "row": "20",
+      "row": "21",
       "sheet": "射手",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1378722359",
       "equipment": "攻速套\n提豐+龍血",
@@ -372,7 +372,7 @@
   "35": [
     {
       "name": "大力神 • 海克力斯",
-      "row": "5",
+      "row": "6",
       "sheet": "戰士",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1719387111",
       "equipment": "降費套/生命套",
@@ -383,7 +383,7 @@
   "36": [
     {
       "name": "小惡魔女僕 • 瑪莉•蘿絲",
-      "row": "7",
+      "row": "10",
       "sheet": "戰士",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1719387111",
       "equipment": "生命套/喵喵拳/龜殼",
@@ -394,7 +394,7 @@
   "37": [
     {
       "name": "放浪行刑官 • 薩德",
-      "row": "8",
+      "row": "11",
       "sheet": "戰士",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1719387111",
       "equipment": "降費/攻速套",
@@ -405,7 +405,7 @@
   "38": [
     {
       "name": "亂世魔王 • 瞳",
-      "row": "9",
+      "row": "12",
       "sheet": "戰士",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1719387111",
       "equipment": "攻擊套.低語                  楓葉/雕像",
@@ -416,7 +416,7 @@
   "39": [
     {
       "name": "斷罪之翼 • 安德瓦莉",
-      "row": "10",
+      "row": "13",
       "sheet": "戰士",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1719387111",
       "equipment": "",
@@ -427,7 +427,7 @@
   "40": [
     {
       "name": "惡欲魔王 • 阿斯莫德",
-      "row": "11",
+      "row": "14",
       "sheet": "戰士",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1719387111",
       "equipment": "生命套/急速套\n吸血劍.雕像",
@@ -436,7 +436,7 @@
     },
     {
       "name": "惡欲魔王 • 阿斯莫德         (專武)",
-      "row": "12",
+      "row": "15",
       "sheet": "戰士",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1719387111",
       "equipment": "生命套/急速套\n吸血劍.雕像",
@@ -447,7 +447,7 @@
   "42": [
     {
       "name": "四聖 • 青龍",
-      "row": "13",
+      "row": "16",
       "sheet": "戰士",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1719387111",
       "equipment": "生命套/急速套\n加費套",
@@ -456,7 +456,7 @@
     },
     {
       "name": "四聖 • 青龍                        (專武)",
-      "row": "14",
+      "row": "17",
       "sheet": "戰士",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1719387111",
       "equipment": "生命套/急速套\n加費套",
@@ -467,7 +467,7 @@
   "44": [
     {
       "name": "嗜血魔劍 • 提爾鋒        ",
-      "row": "15",
+      "row": "18",
       "sheet": "戰士",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1719387111",
       "equipment": "暴擊套/攻速套\n低語+鷹像/",
@@ -476,7 +476,7 @@
     },
     {
       "name": "嗜血魔劍 • 提爾鋒         (專武)",
-      "row": "16",
+      "row": "19",
       "sheet": "戰士",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1719387111",
       "equipment": "暴傷套/攻速套\n低語+鷹像/水瓶(專武)",
@@ -487,7 +487,7 @@
   "46": [
     {
       "name": "迷宮魔王 • 米諾陶",
-      "row": "17",
+      "row": "20",
       "sheet": "戰士",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1719387111",
       "equipment": "攻擊套/攻速套\n低語+生存飾品",
@@ -498,7 +498,7 @@
   "47": [
     {
       "name": "屠龍勇士 • 齊格菲",
-      "row": "18",
+      "row": "21",
       "sheet": "戰士",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1719387111",
       "equipment": "攻擊套/生命套\n憤怒套裝",
@@ -509,7 +509,7 @@
   "48": [
     {
       "name": "戎裝公主 • 齊格菲",
-      "row": "19",
+      "row": "22",
       "sheet": "戰士",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1719387111",
       "equipment": "急速套\n減費套",
@@ -520,7 +520,7 @@
   "49": [
     {
       "name": "六臂蛇魔 • 瑪麗莉絲",
-      "row": "20",
+      "row": "23",
       "sheet": "戰士",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1719387111",
       "equipment": "生命套\n低語+生存飾品",
@@ -531,7 +531,7 @@
   "50": [
     {
       "name": "女武神 • 布倫希爾德",
-      "row": "21",
+      "row": "24",
       "sheet": "戰士",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1719387111",
       "equipment": "爆擊套\n低語+鷹像",
@@ -542,7 +542,7 @@
   "51": [
     {
       "name": "狂獵之王 • 貝奧武夫",
-      "row": "22",
+      "row": "25",
       "sheet": "戰士",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1719387111",
       "equipment": "生命套\n低語+生存飾品",
@@ -553,7 +553,7 @@
   "52": [
     {
       "name": "英靈戰士 • 古娜",
-      "row": "23",
+      "row": "26",
       "sheet": "戰士",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1719387111",
       "equipment": "",
@@ -564,7 +564,7 @@
   "53": [
     {
       "name": "永恆之王 • 亞瑟",
-      "row": "24",
+      "row": "27",
       "sheet": "戰士",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1719387111",
       "equipment": "/",
@@ -608,7 +608,7 @@
   "57": [
     {
       "name": "聖杯騎士 • 加拉哈德",
-      "row": "6",
+      "row": "7",
       "sheet": "坦克",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1397375533",
       "equipment": "急速套/減費套",
@@ -619,7 +619,7 @@
   "58": [
     {
       "name": "凱旋皇女 • 凱撤",
-      "row": "7",
+      "row": "8",
       "sheet": "坦克",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1397375533",
       "equipment": "物防套\n減費套 真理套",
@@ -630,7 +630,7 @@
   "59": [
     {
       "name": "四聖 • 玄武",
-      "row": "8",
+      "row": "9",
       "sheet": "坦克",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1397375533",
       "equipment": "生命套(大劍)/                格擋套(格擋錘)\n減費套",
@@ -641,7 +641,7 @@
   "60": [
     {
       "name": "七紗舞孃 • 莎樂美",
-      "row": "9",
+      "row": "10",
       "sheet": "坦克",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1397375533",
       "equipment": "生命套+短刀+聖樹  格檔套+短刀+聖樹",
@@ -652,7 +652,7 @@
   "61": [
     {
       "name": "英魂統領 • 海德輪",
-      "row": "10",
+      "row": "11",
       "sheet": "坦克",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1397375533",
       "equipment": "降費/真理+生命套",
@@ -663,7 +663,7 @@
   "62": [
     {
       "name": "鍛火龍姬 • 杜瓦林",
-      "row": "11",
+      "row": "12",
       "sheet": "坦克",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1397375533",
       "equipment": "生命套\n減費套",
@@ -674,7 +674,7 @@
   "63": [
     {
       "name": "鐵血統帥 • 龐培",
-      "row": "12",
+      "row": "13",
       "sheet": "坦克",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1397375533",
       "equipment": "生命套+加費套\nor\n生命套+咒法+龜殼",
@@ -685,7 +685,7 @@
   "64": [
     {
       "name": "墮落女武神 • 赫爾維爾",
-      "row": "13",
+      "row": "14",
       "sheet": "坦克",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1397375533",
       "equipment": "抗暴套\n雙防套/加費套",
@@ -696,7 +696,7 @@
   "65": [
     {
       "name": "仲夏夜之夢 • 奧伯隆妮",
-      "row": "14",
+      "row": "15",
       "sheet": "坦克",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1397375533",
       "equipment": "生命套\n君炎劍+龜殼",
@@ -707,7 +707,7 @@
   "66": [
     {
       "name": "冥界判官 • 阿努比斯",
-      "row": "15",
+      "row": "16",
       "sheet": "坦克",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1397375533",
       "equipment": "生命套\n君炎劍+龜殼",
@@ -718,7 +718,7 @@
   "67": [
     {
       "name": "野獸之王 • 海爾曼",
-      "row": "16",
+      "row": "17",
       "sheet": "坦克",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1397375533",
       "equipment": "急速套+減費套\nor\n生命套+咒法+龜殼",
@@ -729,7 +729,7 @@
   "68": [
     {
       "name": "荒野暴徒 • 歐律提翁",
-      "row": "17",
+      "row": "18",
       "sheet": "坦克",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1397375533",
       "equipment": "生命套\n真理套",
@@ -740,7 +740,7 @@
   "69": [
     {
       "name": "古樹守衛 • 特拉希爾",
-      "row": "18",
+      "row": "19",
       "sheet": "坦克",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1397375533",
       "equipment": "生命套\n君炎劍+龜殼",
@@ -751,7 +751,7 @@
   "70": [
     {
       "name": "遠古魔像 • 戈輪",
-      "row": "19",
+      "row": "20",
       "sheet": "坦克",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1397375533",
       "equipment": "生命套\n減費套",
@@ -762,7 +762,7 @@
   "71": [
     {
       "name": "史萊姆王 • 咕咚",
-      "row": "20",
+      "row": "21",
       "sheet": "坦克",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1397375533",
       "equipment": "生命套\n加費套",
@@ -983,7 +983,7 @@
       "row": "4",
       "sheet": "牧師",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1689521295",
-      "equipment": "急速套\n減費套",
+      "equipment": "急速套\n減費套                           ",
       "portrait": "/verified-guide/bde3e397a2056ea4.png",
       "equipmentImages": []
     }
@@ -994,7 +994,7 @@
       "row": "5",
       "sheet": "牧師",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1689521295",
-      "equipment": "急速套\n減費套",
+      "equipment": "急速套\n減費套                           ",
       "portrait": "/verified-guide/eb3def06bc450943.png",
       "equipmentImages": []
     }
@@ -1005,7 +1005,7 @@
       "row": "7",
       "sheet": "牧師",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1689521295",
-      "equipment": "急速套\n減費套",
+      "equipment": "急速套\n減費套                           ",
       "portrait": "/verified-guide/572eceefaaa9509a.png",
       "equipmentImages": []
     }
@@ -1016,7 +1016,7 @@
       "row": "8",
       "sheet": "牧師",
       "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREVRXcRDNRRKeVnVVseKgTcc4X5nHulX90S8CqalKqY_o85lrsOKPv2kA7SJvYgPNVNydzGU2aAMSl/pubhtml?gid=1689521295",
-      "equipment": "急速套\n減費套",
+      "equipment": "急速套\n減費套                           ",
       "portrait": "/verified-guide/952f95588f2e9c85.png",
       "equipmentImages": []
     }
